@@ -1,0 +1,9 @@
+2025-03-21 20:46:43,958 - TokenTrader - WARNING - Using fallback Ethereum provider. Set ETHEREUM_NODE_URL for production use.
+2025-03-21 20:48:08,953 - TokenTrader - WARNING - Using fallback Ethereum provider. Set ETHEREUM_NODE_URL for production use.
+2025-03-21 20:48:08,957 - CryptoTracker - ERROR - Error initializing WalletTracker: Non-hexadecimal digit found
+2025-03-21 20:58:10,243 - TokenTrader - WARNING - Using fallback Ethereum provider. Set ETHEREUM_NODE_URL for production use.
+2025-03-21 20:58:10,243 - CryptoTracker - ERROR - Error initializing WalletTracker: Non-hexadecimal digit found
+2025-03-21 21:02:23,237 - TokenTrader - WARNING - Using fallback Ethereum provider. Set ETHEREUM_NODE_URL for production use.
+2025-03-21 21:02:23,244 - CryptoTracker - ERROR - Error initializing WalletTracker: Non-hexadecimal digit found
+2025-03-21 21:05:19,543 - TokenTrader - WARNING - Using fallback Ethereum provider. Set ETHEREUM_NODE_URL for production use.
+2025-03-21 21:05:19,543 - CryptoTracker - ERROR - Error initializing WalletTracker: Non-hexadecimal digit found

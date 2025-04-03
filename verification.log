@@ -1,0 +1,38 @@
+2025-03-21 21:08:26,784 - TokenTrader - WARNING - Using fallback Ethereum provider. Set ETHEREUM_NODE_URL for production use.
+2025-03-21 21:08:26,786 - CryptoTracker - ERROR - Error initializing WalletTracker: Non-hexadecimal digit found
+2025-03-21 21:09:39,280 - TokenVerifier - INFO - Verifying token 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 on ethereum
+2025-03-21 21:09:39,287 - TokenVerifier - INFO - Using Rugcheck API for 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+2025-03-21 21:09:39,414 - TokenVerifier - INFO - Using TweetScout API for 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+2025-03-21 21:09:40,091 - TokenVerifier - WARNING - Rugcheck API returned status 404, falling back to web scraping
+2025-03-21 21:09:40,092 - TokenVerifier - INFO - Using Rugcheck web scraping for 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+2025-03-21 21:09:41,303 - TokenVerifier - WARNING - TweetScout API returned status 500, falling back to web scraping
+2025-03-21 21:09:41,303 - TokenVerifier - INFO - Using TweetScout web scraping for 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+2025-03-21 21:09:42,053 - TokenVerifier - ERROR - Failed to access TweetScout website: 403
+2025-03-21 21:09:42,055 - TokenVerifier - WARNING - Token considered unsafe: High risk score: 100/100
+2025-03-21 21:09:42,063 - TokenVerifier - INFO - Verifying token 0x514910771af9ca656af840dff83e8264ecf986ca on ethereum
+2025-03-21 21:09:42,065 - TokenVerifier - INFO - Using Rugcheck API for 0x514910771af9ca656af840dff83e8264ecf986ca
+2025-03-21 21:09:42,068 - TokenVerifier - INFO - Using TweetScout API for 0x514910771af9ca656af840dff83e8264ecf986ca
+2025-03-21 21:09:42,667 - TokenVerifier - WARNING - Rugcheck API returned status 404, falling back to web scraping
+2025-03-21 21:09:42,681 - TokenVerifier - INFO - Using Rugcheck web scraping for 0x514910771af9ca656af840dff83e8264ecf986ca
+2025-03-21 21:09:42,964 - TokenVerifier - WARNING - TweetScout API returned status 500, falling back to web scraping
+2025-03-21 21:09:42,965 - TokenVerifier - INFO - Using TweetScout web scraping for 0x514910771af9ca656af840dff83e8264ecf986ca
+2025-03-21 21:09:43,443 - TokenVerifier - ERROR - Failed to access TweetScout website: 403
+2025-03-21 21:09:43,447 - TokenVerifier - WARNING - Token considered unsafe: High risk score: 100/100
+2025-03-21 21:09:43,453 - TokenVerifier - INFO - Verifying token 0xdac17f958d2ee523a2206206994597c13d831ec7 on ethereum
+2025-03-21 21:09:43,453 - TokenVerifier - INFO - Using Rugcheck API for 0xdac17f958d2ee523a2206206994597c13d831ec7
+2025-03-21 21:09:43,457 - TokenVerifier - INFO - Using TweetScout API for 0xdac17f958d2ee523a2206206994597c13d831ec7
+2025-03-21 21:09:44,016 - TokenVerifier - WARNING - Rugcheck API returned status 404, falling back to web scraping
+2025-03-21 21:09:44,016 - TokenVerifier - INFO - Using Rugcheck web scraping for 0xdac17f958d2ee523a2206206994597c13d831ec7
+2025-03-21 21:09:44,473 - TokenVerifier - WARNING - TweetScout API returned status 500, falling back to web scraping
+2025-03-21 21:09:44,473 - TokenVerifier - INFO - Using TweetScout web scraping for 0xdac17f958d2ee523a2206206994597c13d831ec7
+2025-03-21 21:09:44,930 - TokenVerifier - ERROR - Failed to access TweetScout website: 403
+2025-03-21 21:09:44,933 - TokenVerifier - WARNING - Token considered unsafe: High risk score: 100/100
+2025-03-21 21:09:44,936 - TokenVerifier - INFO - Verifying token epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v on solana
+2025-03-21 21:09:44,938 - TokenVerifier - INFO - Using Rugcheck API for epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v
+2025-03-21 21:09:44,939 - TokenVerifier - INFO - Using TweetScout API for epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v
+2025-03-21 21:09:45,534 - TokenVerifier - WARNING - Rugcheck API returned status 404, falling back to web scraping
+2025-03-21 21:09:45,536 - TokenVerifier - INFO - Using Rugcheck web scraping for epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v
+2025-03-21 21:09:45,831 - TokenVerifier - WARNING - TweetScout API returned status 500, falling back to web scraping
+2025-03-21 21:09:45,833 - TokenVerifier - INFO - Using TweetScout web scraping for epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v
+2025-03-21 21:09:46,283 - TokenVerifier - ERROR - Failed to access TweetScout website: 403
+2025-03-21 21:09:46,286 - TokenVerifier - WARNING - Token considered unsafe: High risk score: 100/100
